@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>Be Graceとは｜私が大切にしていること</title>
+<meta name="theme-color" content="#3a96bf" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,400;1,500&family=Shippori+Mincho:wght@400;500;600&display=swap" rel="stylesheet" />
+<style>
+  :root{ --accent:#3a96bf; --accent2:#5aa8ca; --ink:#3a4750; --ink-soft:#5f7178; --line:#dbe9f0; --card:#ffffff; }
+  *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent;}
+  body{ font-family:"Shippori Mincho","Hiragino Mincho ProN",serif; color:var(--ink); min-height:100vh; line-height:1.95;
+    -webkit-font-smoothing:antialiased;
+    background:radial-gradient(120% 80% at 50% -8%, #ffffff 0%, rgba(255,255,255,0) 50%),
+      linear-gradient(160deg, #fcfdfe 0%, #f3f7f9 52%, #e9eff3 100%); background-attachment:fixed; }
+  .wrap{ max-width:480px; margin:0 auto; padding:34px 24px 52px; }
+
+  .brand{ text-align:center; }
+  .brand .mark{ font-family:"Cormorant Garamond",serif; font-style:italic; font-weight:500; font-size:40px; color:var(--accent); line-height:1; }
+  .eyebrow{ text-align:center; font-size:12px; letter-spacing:.34em; color:var(--ink-soft); margin-top:12px; }
+  .h1{ text-align:center; font-family:"Shippori Mincho",serif; font-weight:600; font-size:23px; margin-top:6px; }
+  .rule{ width:46px; height:1px; margin:16px auto 0; background:linear-gradient(90deg,transparent,var(--accent),transparent); opacity:.7; }
+
+  .photo{ width:108px; height:108px; border-radius:50%; margin:24px auto 0; position:relative; overflow:hidden;
+    background:linear-gradient(160deg,var(--accent2),var(--accent)); box-shadow:0 12px 28px -12px var(--accent); }
+  .photo img{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:center 5%; }
+  /* 切り抜き写真：小さめの四角／中は青くしない・青い光は外側にふわっと（元の丸写真と同じ雰囲気） */
+  .famphoto{ width:150px; height:150px; margin:24px auto 2px; border-radius:22px; overflow:hidden;
+    background:#fbfaf8;
+    box-shadow:0 13px 28px -12px rgba(58,150,191,.5); }
+  .famphoto img{ width:100%; height:100%; object-fit:cover; object-position:center 14%; display:block; }
+  .pname{ text-align:center; font-size:13px; color:var(--ink-soft); letter-spacing:.04em; margin-top:12px; }
+  .pname b{ color:var(--ink); font-weight:600; font-size:14.5px; }
+
+  .lead{ text-align:center; font-size:15.5px; line-height:2.15; margin:22px 4px 6px; }
+  .lead .em{ color:var(--accent); font-weight:600; }
+
+  .sec-eyebrow{ text-align:center; font-size:11.5px; letter-spacing:.28em; color:var(--accent); margin:40px 0 14px; }
+  .card{ background:var(--card); border:1px solid var(--line); border-radius:20px; box-shadow:0 16px 40px -26px rgba(60,90,110,.5);
+    padding:22px 20px; margin-bottom:14px; }
+  .value .vt{ font-family:"Shippori Mincho",serif; font-weight:600; font-size:15.5px; color:var(--ink); margin-bottom:8px; display:flex; align-items:center; gap:9px; }
+  .value .vt .n{ font-family:"Cormorant Garamond",serif; font-style:italic; color:var(--accent); font-size:19px; }
+  .value .vc{ font-size:13.5px; line-height:2.05; color:var(--ink-soft); }
+
+  .story{ background:var(--card); border:1px solid var(--line); border-radius:20px; box-shadow:0 16px 40px -26px rgba(60,90,110,.5);
+    padding:24px 21px; }
+  .story p{ font-size:13.8px; line-height:2.15; color:var(--ink); }
+  .story p + p{ margin-top:14px; }
+  .story .hl{ color:var(--accent); font-weight:600; }
+
+  .msg{ text-align:center; font-size:15.5px; line-height:2.15; margin:40px 4px 20px; }
+  .cta{ display:flex; align-items:center; gap:14px; text-decoration:none; color:#355f72; border-radius:16px; padding:17px 18px;
+    background:linear-gradient(100deg,#a9c8d8 16%,#dde9ef 43%,#fbfdff 50%,#dde9ef 57%,#a9c8d8 84%); background-size:220% auto;
+    animation:shimmer 6.5s linear infinite; box-shadow:0 12px 26px -14px rgba(90,140,165,.55); }
+  @keyframes shimmer{ to{ background-position:-220% center; } }
+  @media (prefers-reduced-motion:reduce){ .cta{ animation:none; } }
+  .cta .ico{ width:30px; display:flex; justify-content:center; color:#355f72; }
+  .cta .ico svg{ width:23px; height:23px; }
+  .cta .t b{ display:block; font-size:15px; font-weight:600; color:#2f5668; }
+  .cta .t small{ display:block; font-size:12px; margin-top:2px; color:rgba(50,85,100,.8); }
+  .cta .arr{ margin-left:auto; color:#355f72; font-family:"Cormorant Garamond",serif; font-style:italic; font-size:18px; }
+
+  .foot{ text-align:center; margin-top:34px; font-size:12px; color:var(--ink-soft); line-height:2; }
+  .foot .fmark{ font-family:"Cormorant Garamond",serif; font-style:italic; font-size:16px; color:var(--accent); }
+  .draftnote{ text-align:center; font-size:11px; color:#9bb0bb; margin-top:18px; line-height:1.8; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="brand"><div class="mark">Be Grace</div></div>
+    <div class="eyebrow">ABOUT</div>
+    <div class="h1">Be Graceとは</div>
+    <div class="rule"></div>
+
+    <!-- リード（なお様の言葉：クロージング資料より） -->
+    <div class="lead">
+      カラダと心を整えて、<br><span class="em">本来の輝きを取り戻す。</span><br><br>
+      一生、自分で自分を整えられる女性へ。<br>
+      女性としての人生を、<br>軽やかに謳歌するために。
+    </div>
+
+    <!-- 大切にしていること（なお様の言葉） -->
+    <div class="sec-eyebrow">私が大切にしていること</div>
+
+    <div class="card value">
+      <div class="vt"><span class="n">01</span>カラダと心は、つながっている</div>
+      <div class="vc">カラダが変われば、こころが変わる。<br>こころが変われば、カラダが変わる。<br>どちらか一方だけでは、バランスは取れません。</div>
+    </div>
+    <div class="card value">
+      <div class="vt"><span class="n">02</span>変化は、掛け算で起きる</div>
+      <div class="vc">カラダだけ、心だけを変えても、女性は根本からは変わらない。<br>骨格 × 腸 × ホルモン × 心 × 潜在意識——<br>すべてが整った瞬間、女性は一気に変わります。</div>
+    </div>
+    <div class="card value">
+      <div class="vt"><span class="n">03</span>一生、自分で整えられる人へ</div>
+      <div class="vc">人を頼らず、一生涯、自分のカラダをケアできる。<br>精神的に自立し、自分を愛し、幸せで豊かな人生を手に入れる。<br>それが、Be Graceのゴールです。</div>
+    </div>
+
+    <!-- なぜ、このメソッドなのか（なお様の歩み・クロージング資料より） -->
+    <div class="sec-eyebrow">なぜ、このメソッドなのか</div>
+    <div class="story">
+      <p>13年間、美容整体院の院長として、<br><span class="hl">1万人以上の女性</span>の心身に向き合ってきました。</p>
+      <p>そして私自身も、<span class="hl">26年間</span>、<br>セルフケアを実践し続けています。</p>
+      <p>整体、ヨガ、フェムテック、潜在意識、量子力学、認知科学、エネルギー美容、瞑想。</p>
+      <p>これまで学び、実践し、現場で確かめてきたすべてを、<br>女性が自分のカラダと心を整え、<br>本来の美しさを取り戻すための<br>「Be Graceメソッド」として形にしました。</p>
+      <p>娘の成長とともに、<br>時代やライフステージの変化に合わせて磨き続けてきた、<br>唯一無二のセルフ美容整体メソッドです。</p>
+    </div>
+
+    <!-- 写真（娘さんと）：お話の直後・下に配置 -->
+    <div class="famphoto"><img src="oyako.png" alt="なおと娘" onerror="this.remove()"></div>
+    <div class="pname"><b>なお</b>　Be Graceメソッド創始者・講師</div>
+
+    <!-- さいご（なお様の言葉） -->
+    <div class="msg">
+      たった1つの決断、<br>たった1つの出会いで、<br>人生は変えられます。<br><br>
+      私自身が、そうでした。<br><br>
+      このページが、<br>あなたが自分のカラダと心を整え、<br>本来の美しさを思い出す<br>小さなきっかけになりますように。<br><br>
+      Be Graceのご案内は、<br>公式LINEからお届けしています🤍
+    </div>
+    <a class="cta" href="https://lin.ee/zMSBmw7" target="_blank" rel="noopener">
+      <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 5.5h16a1.5 1.5 0 0 1 1.5 1.5v8a1.5 1.5 0 0 1-1.5 1.5H9.5L5 21v-3H4a1.5 1.5 0 0 1-1.5-1.5V7A1.5 1.5 0 0 1 4 5.5Z" stroke-linejoin="round"/></svg></span>
+      <span class="t"><b>公式LINE</b><small>無料ギフトや最新情報を受け取る</small></span>
+      <span class="arr">→</span>
+    </a>
+
+    <div class="foot"><span class="fmark">Be Grace</span><br>あなたが、あなたに還る時間を。</div>
+  </div>
+</body>
+</html>
